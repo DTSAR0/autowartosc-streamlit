@@ -1,0 +1,8 @@
+.venv/
+__pycache__/
+*.pyc
+.DS_Store
+wyniki/
+archive_update.zip
+autowartosc_deploy.zip
+*.pdf
